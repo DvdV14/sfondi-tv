@@ -1,0 +1,557 @@
+[
+  {
+    "location": "Forest",
+    "title": "Aurora Forest",
+    "author": "MoeWalls",
+    "tags": [
+      "cyberpunk",
+      "dark"
+    ],
+    "url_4k": "https://github.com/bisk-one/projectivity-wallpapers/releases/download/1.0/aurora-forest-cfr.mp4",
+    "url_1080p": "https://github.com/bisk-one/projectivity-wallpapers/releases/download/1.0/aurora-forest-cfr.mp4"
+  },
+  {
+    "location": "Space",
+    "title": "Black Hole",
+    "author": "MoeWalls",
+    "tags": [
+      "cyberpunk",
+      "dark"
+    ],
+    "url_4k": "https://github.com/bisk-one/projectivity-wallpapers/releases/download/1.0/black-hole-dark-space-1-moewalls-com.mp4",
+    "url_1080p": "https://github.com/bisk-one/projectivity-wallpapers/releases/download/1.0/black-hole-dark-space-1-moewalls-com.mp4"
+  },
+  {
+    "location": "Cyberpunk",
+    "title": "Cyberpunk City",
+    "author": "MoeWalls",
+    "tags": [
+      "cyberpunk",
+      "dark"
+    ],
+    "url_4k": "https://github.com/bisk-one/projectivity-wallpapers/releases/download/1.0/cyberpunk-city-com.mp4",
+    "url_1080p": "https://github.com/bisk-one/projectivity-wallpapers/releases/download/1.0/cyberpunk-city-com.mp4"
+  },
+  {
+    "location": "Cyberpunk",
+    "title": "Night City",
+    "author": "MoeWalls",
+    "tags": [
+      "cyberpunk",
+      "dark"
+    ],
+    "url_4k": "https://github.com/bisk-one/projectivity-wallpapers/releases/download/1.0/night-city--com.mp4",
+    "url_1080p": "https://github.com/bisk-one/projectivity-wallpapers/releases/download/1.0/night-city--com.mp4"
+  },
+  {
+    "location": "TOKYO | FORM",
+    "title": "Tokyo Station from Above",
+    "author": "Nesnad / Wikimedia Commons — CC BY-SA 4.0",
+    "tags": [
+      "cinema"
+    ],
+    "url_1080p": "https://upload.wikimedia.org/wikipedia/commons/1/14/Tokyo_station_-_fromabove-2017-12-12.webm"
+  },
+  {
+    "location": "TOKYO | CINEMA",
+    "title": "Shibuya Crossing",
+    "author": "Basile Morin / Wikimedia Commons — CC BY-SA 4.0",
+    "tags": [
+      "cinema"
+    ],
+    "url_1080p": "https://upload.wikimedia.org/wikipedia/commons/5/53/Shibuya_Crossing%2C_Tokyo%2C_Japan_%28video%29.webm"
+  },
+  {
+    "location": "FORM | NOIR | CINEMA",
+    "title": "Brickell — Glass Towers at Sunset",
+    "author": "Joshua Michaels & Hal Bergman — Aerial Community",
+    "tags": [
+      "cinema",
+      "dark"
+    ],
+    "url_1080p": "https://github.com/glouel/AerialCommunity/releases/download/mw2-1080p-h264/video_inspire_florida_miami_brickell_sunset_00036.1080-h264.mov",
+    "url_4k": "https://github.com/glouel/AerialCommunity/releases/download/mw2-4k-sdr/video_inspire_florida_miami_brickell_sunset_00036.4k-sdr.mov"
+  },
+  {
+    "location": "NOIR | CINEMA",
+    "title": "Las Vegas — Neon Dusk",
+    "author": "Joshua Michaels & Hal Bergman — Aerial Community",
+    "tags": [
+      "cinema",
+      "dark"
+    ],
+    "url_1080p": "https://github.com/glouel/AerialCommunity/releases/download/mw2-1080p-h264/video_inspire_nevada_lasvegas_northstrip_021.1080-h264.mov",
+    "url_4k": "https://github.com/glouel/AerialCommunity/releases/download/mw2-4k-sdr/video_inspire_nevada_lasvegas_northstrip_021.4k-sdr.mov"
+  },
+  {
+    "location": "CINEMA | NOIR",
+    "title": "San Francisco — Fog over Twin Peaks",
+    "author": "Joshua Michaels & Hal Bergman — Aerial Community",
+    "tags": [
+      "cinema"
+    ],
+    "url_1080p": "https://github.com/glouel/AerialCommunity/releases/download/mw2-1080p-h264/video_inspire_sanfrancisco_castro_005.1080-h264.mov",
+    "url_4k": "https://github.com/glouel/AerialCommunity/releases/download/mw2-4k-sdr/video_inspire_sanfrancisco_castro_005.4k-sdr.mov"
+  },
+  {
+    "location": "NOIR | CINEMA",
+    "title": "Austin — Evening Lights",
+    "author": "Joshua Michaels & Hal Bergman — Aerial Community",
+    "tags": [
+      "cinema",
+      "dark"
+    ],
+    "url_1080p": "https://github.com/glouel/AerialCommunity/releases/download/mw2-1080p-h264/video_inspire_texas_austin_oct2019_evening_00085.1080-h264.mov",
+    "url_4k": "https://github.com/glouel/AerialCommunity/releases/download/mw2-4k-sdr/video_inspire_texas_austin_oct2019_evening_00085.4k-sdr.mov"
+  },
+  {
+    "location": "FORM | CINEMA",
+    "title": "Portland — Golden Skyline",
+    "author": "Joshua Michaels & Hal Bergman — Aerial Community",
+    "tags": [
+      "cinema"
+    ],
+    "url_1080p": "https://github.com/glouel/AerialCommunity/releases/download/mw2-1080p-h264/video_inspire_oregon_portland_00064.1080-h264.mov",
+    "url_4k": "https://github.com/glouel/AerialCommunity/releases/download/mw2-4k-sdr/video_inspire_oregon_portland_00064.4k-sdr.mov"
+  },
+  {
+    "location": "FORM | ZEN",
+    "title": "Lake Como — Hillside Village",
+    "author": "Joshua Michaels & Hal Bergman — Aerial Community",
+    "tags": [
+      "cinema"
+    ],
+    "url_1080p": "https://github.com/glouel/AerialCommunity/releases/download/mw2-1080p-h264/video_inspire_italy_como_cerano-dintelvi_006.1080-h264.mov",
+    "url_4k": "https://github.com/glouel/AerialCommunity/releases/download/mw2-4k-sdr/video_inspire_italy_como_cerano-dintelvi_006.4k-sdr.mov"
+  },
+  {
+    "location": "FORM | ZEN",
+    "title": "Avalon — Coastal Architecture",
+    "author": "Joshua Michaels & Hal Bergman — Aerial Community",
+    "tags": [
+      "cinema"
+    ],
+    "url_1080p": "https://github.com/glouel/AerialCommunity/releases/download/mw2-1080p-h264/video_inspire_california_catalina_avalon_00053.1080-h264.mov",
+    "url_4k": "https://github.com/glouel/AerialCommunity/releases/download/mw2-4k-sdr/video_inspire_california_catalina_avalon_00053.4k-sdr.mov"
+  },
+  {
+    "location": "FORM | MONUMENT | CINEMA",
+    "title": "Bixby Creek Bridge",
+    "author": "Joshua Michaels & Hal Bergman — Aerial Community",
+    "tags": [
+      "cinema"
+    ],
+    "url_1080p": "https://github.com/glouel/AerialCommunity/releases/download/mw2-1080p-h264/video_inspire_california_big-sur_bixby_005.1080-h264.mov",
+    "url_4k": "https://github.com/glouel/AerialCommunity/releases/download/mw2-4k-sdr/video_inspire_california_big-sur_bixby_005.4k-sdr.mov"
+  },
+  {
+    "location": "FORM | MONUMENT",
+    "title": "Edinburgh — Salisbury Crags",
+    "author": "Joshua Michaels & Hal Bergman — Aerial Community",
+    "tags": [
+      "cinema"
+    ],
+    "url_1080p": "https://github.com/glouel/AerialCommunity/releases/download/mw2-1080p-h264/video_inspire_uk_edinburgh_arthursseat_010.1080-h264.mov",
+    "url_4k": "https://github.com/glouel/AerialCommunity/releases/download/mw2-4k-sdr/video_inspire_uk_edinburgh_arthursseat_010.4k-sdr.mov"
+  },
+  {
+    "location": "FORM | CINEMA",
+    "title": "London — Hampstead Heath",
+    "author": "Joshua Michaels & Hal Bergman — Aerial Community",
+    "tags": [
+      "cinema"
+    ],
+    "url_1080p": "https://github.com/glouel/AerialCommunity/releases/download/mw2-1080p-h264/video_inspire_uk_london_hampstead-heath_003.1080-h264.mov",
+    "url_4k": "https://github.com/glouel/AerialCommunity/releases/download/mw2-4k-sdr/video_inspire_uk_london_hampstead-heath_003.4k-sdr.mov"
+  },
+  {
+    "location": "CINEMA | MONUMENT",
+    "title": "Pecos — Fog on the Desert",
+    "author": "Joshua Michaels & Hal Bergman — Aerial Community",
+    "tags": [
+      "cinema"
+    ],
+    "url_1080p": "https://github.com/glouel/AerialCommunity/releases/download/mw2-1080p-h264/video_inspire_texas_pecos_foggy-landscape_00018.1080-h264.mov",
+    "url_4k": "https://github.com/glouel/AerialCommunity/releases/download/mw2-4k-sdr/video_inspire_texas_pecos_foggy-landscape_00018.4k-sdr.mov"
+  },
+  {
+    "location": "ZEN | CINEMA",
+    "title": "Montgomery — Morning Mist",
+    "author": "Joshua Michaels & Hal Bergman — Aerial Community",
+    "tags": [
+      "cinema"
+    ],
+    "url_1080p": "https://github.com/glouel/AerialCommunity/releases/download/mw2-1080p-h264/video_inspire_alabama_montgomery_countryside_00007.1080-h264.mov",
+    "url_4k": "https://github.com/glouel/AerialCommunity/releases/download/mw2-4k-sdr/video_inspire_alabama_montgomery_countryside_00007.4k-sdr.mov"
+  },
+  {
+    "location": "ZEN | CINEMA",
+    "title": "Sierra Mar — Sunrise",
+    "author": "Joshua Michaels & Hal Bergman — Aerial Community",
+    "tags": [
+      "cinema"
+    ],
+    "url_1080p": "https://github.com/glouel/AerialCommunity/releases/download/mw2-1080p-h264/video_inspire_california_vineyard_sierra-mar_sunrise_110.1080-h264.mov",
+    "url_4k": "https://github.com/glouel/AerialCommunity/releases/download/mw2-4k-sdr/video_inspire_california_vineyard_sierra-mar_sunrise_110.4k-sdr.mov"
+  },
+  {
+    "location": "ZEN | FORM",
+    "title": "Santa Barbara — Pier at Dusk",
+    "author": "Joshua Michaels & Hal Bergman — Aerial Community",
+    "tags": [
+      "cinema",
+      "dark"
+    ],
+    "url_1080p": "https://github.com/glouel/AerialCommunity/releases/download/mw2-1080p-h264/video_inspire_california_santa-barbara_050.1080-h264.mov",
+    "url_4k": "https://github.com/glouel/AerialCommunity/releases/download/mw2-4k-sdr/video_inspire_california_santa-barbara_050.4k-sdr.mov"
+  },
+  {
+    "location": "MONUMENT | CINEMA",
+    "title": "Oregon — Coastal Sea Stacks",
+    "author": "Joshua Michaels & Hal Bergman — Aerial Community",
+    "tags": [
+      "cinema"
+    ],
+    "url_1080p": "https://github.com/glouel/AerialCommunity/releases/download/mw2-1080p-h264/video_inspire_oregon_lone-ranch-beach_00015.1080-h264.mov",
+    "url_4k": "https://github.com/glouel/AerialCommunity/releases/download/mw2-4k-sdr/video_inspire_oregon_lone-ranch-beach_00015.4k-sdr.mov"
+  },
+  {
+    "location": "NOIR | FORM",
+    "title": "Sydney — Rain over the Harbour",
+    "author": "SIB technology / Wikimedia Commons",
+    "tags": [
+      "cinema"
+    ],
+    "url_4k": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Time-Lapse_Video_of_Sydney_Harbour_and_Sydney_Harbour_Bridge_on_a_wet_and_rainy_day.webm",
+    "url_1080p": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Time-Lapse_Video_of_Sydney_Harbour_and_Sydney_Harbour_Bridge_on_a_wet_and_rainy_day.webm"
+  },
+  {
+    "location": "CINEMA | FORM",
+    "title": "Bangkok — Silom Sunset",
+    "author": "Don Ramey Logan / Wikimedia Commons",
+    "tags": [
+      "cinema",
+      "dark"
+    ],
+    "url_4k": "https://upload.wikimedia.org/wikipedia/commons/1/13/Silom_Sunset_Timelapse_by_Don_Ramey_Logan.webm",
+    "url_1080p": "https://upload.wikimedia.org/wikipedia/commons/1/13/Silom_Sunset_Timelapse_by_Don_Ramey_Logan.webm"
+  },
+  {
+    "location": "NOIR | CINEMA",
+    "title": "Manhattan — City Lights",
+    "author": "the Dronalist / Wikimedia Commons",
+    "tags": [
+      "cinema",
+      "dark"
+    ],
+    "url_4k": "https://upload.wikimedia.org/wikipedia/commons/3/32/Aerial_views_of_Midtown_Manhattan%2C_New_York_City%2C_USA_at_night_including_Times_Square%2C_Empire_State_Building%2C_Herald_Square_and_Bank_of_America_Tower.webm",
+    "url_1080p": "https://upload.wikimedia.org/wikipedia/commons/3/32/Aerial_views_of_Midtown_Manhattan%2C_New_York_City%2C_USA_at_night_including_Times_Square%2C_Empire_State_Building%2C_Herald_Square_and_Bank_of_America_Tower.webm"
+  },
+  {
+    "location": "NOIR | FORM",
+    "title": "New York — Williamsburg Bridge at Twilight",
+    "author": "the Dronalist / Wikimedia Commons",
+    "tags": [
+      "cinema",
+      "dark"
+    ],
+    "url_4k": "https://upload.wikimedia.org/wikipedia/commons/0/06/Aerial_views_of_Williamsburg_Bridge_and_Downtown_New_York_City_USA_at_twilight.webm",
+    "url_1080p": "https://upload.wikimedia.org/wikipedia/commons/0/06/Aerial_views_of_Williamsburg_Bridge_and_Downtown_New_York_City_USA_at_twilight.webm"
+  },
+  {
+    "location": "NOIR | CINEMA",
+    "title": "Times Square — Night",
+    "author": "the Dronalist / Wikimedia Commons",
+    "tags": [
+      "cinema",
+      "dark"
+    ],
+    "url_4k": "https://upload.wikimedia.org/wikipedia/commons/d/de/Aerial_views_at_night_of_Times_Square%2C_Midtown_Manhattan%2C_Times_Square_Tower%2C_One_Times_Square%2C_One_Five_One%2C_New_York_City%2C_USA.webm",
+    "url_1080p": "https://upload.wikimedia.org/wikipedia/commons/d/de/Aerial_views_at_night_of_Times_Square%2C_Midtown_Manhattan%2C_Times_Square_Tower%2C_One_Times_Square%2C_One_Five_One%2C_New_York_City%2C_USA.webm"
+  },
+  {
+    "location": "FORM | MONUMENT",
+    "title": "Landwasser Viaduct",
+    "author": "Video: Capricorn4049 Audio: Kevin MacLeod / Wikimedia Commons",
+    "tags": [
+      "cinema"
+    ],
+    "url_4k": "https://upload.wikimedia.org/wikipedia/commons/7/72/Landwasserviadukt%2C_aerial_video.webm",
+    "url_1080p": "https://upload.wikimedia.org/wikipedia/commons/7/72/Landwasserviadukt%2C_aerial_video.webm"
+  },
+  {
+    "location": "OCEAN | CINEMA",
+    "title": "Black Sea — Storm Waves",
+    "author": "Евгений / Wikimedia Commons",
+    "tags": [
+      "cinema",
+      "dark"
+    ],
+    "url_4k": "https://upload.wikimedia.org/wikipedia/commons/b/b8/%D0%A8%D1%82%D0%BE%D1%80%D0%BC_%D0%BD%D0%B0_%D0%A7%D0%B5%D1%80%D0%BD%D0%BE%D0%BC_%D0%BC%D0%BE%D1%80%D0%B5_Storm_on_the_Black_Sea..webm",
+    "url_1080p": "https://upload.wikimedia.org/wikipedia/commons/b/b8/%D0%A8%D1%82%D0%BE%D1%80%D0%BC_%D0%BD%D0%B0_%D0%A7%D0%B5%D1%80%D0%BD%D0%BE%D0%BC_%D0%BC%D0%BE%D1%80%D0%B5_Storm_on_the_Black_Sea..webm"
+  },
+  {
+    "location": "OCEAN | ZEN",
+    "title": "Madeira — Underwater Reserve",
+    "author": "Victor Marafona",
+    "tags": [
+      "cinema"
+    ],
+    "url_1080p": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Madeira_Garajau.webm"
+  },
+  {
+    "location": "OCEAN | ZEN",
+    "title": "Red Sea — Drifting Jellyfish",
+    "author": "Kora27",
+    "tags": [
+      "cinema",
+      "dark"
+    ],
+    "url_1080p": "https://upload.wikimedia.org/wikipedia/commons/3/31/Quallen_im_Roten_Meer_DSCF1963.webm"
+  },
+  {
+    "location": "OCEAN | ZEN",
+    "title": "Red Sea — Coral Reef",
+    "author": "Kora27",
+    "tags": [
+      "cinema"
+    ],
+    "url_1080p": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Unterwasserwelt%2C_Korallenriff_im_Roten_Meer_DSCF1654.webm"
+  },
+  {
+    "location": "Undersea",
+    "title": "Alaskan Jellies 1",
+    "tags": [
+      "undersea",
+      "dark"
+    ],
+    "url_1080p": "https://sylvan.apple.com/Aerials/2x/Videos/AK_A004_C012_SDR_20191217_SDR_2K_HEVC.mov",
+    "url_1080p_hdr": "https://sylvan.apple.com/Aerials/2x/Videos/AK_A004_C012_HDR_20191217_HDR_2K_HEVC.mov",
+    "url_4k": "https://sylvan.apple.com/Aerials/2x/Videos/AK_A004_C012_SDR_20191217_SDR_4K_HEVC.mov",
+    "url_4k_hdr": "https://sylvan.apple.com/Aerials/2x/Videos/AK_A004_C012_HDR_20191217_HDR_4K_HEVC.mov"
+  },
+  {
+    "location": "Undersea",
+    "title": "Alaskan Jellies 2",
+    "tags": [
+      "undersea",
+      "dark"
+    ],
+    "url_1080p": "https://sylvan.apple.com/Aerials/2x/Videos/g201_AK_A003_C014_SDR_20191113_SDR_2K_HEVC.mov",
+    "url_1080p_hdr": "https://sylvan.apple.com/Aerials/2x/Videos/g201_AK_A003_C014_HDR_20191028_HDR_2K_HEVC.mov",
+    "url_4k": "https://sylvan.apple.com/Aerials/2x/Videos/g201_AK_A003_C014_SDR_20191113_SDR_4K_HEVC.mov",
+    "url_4k_hdr": "https://sylvan.apple.com/Aerials/2x/Videos/g201_AK_A003_C014_HDR_20191028_HDR_4K_HEVC.mov"
+  },
+  {
+    "location": "Undersea",
+    "title": "Barracudas",
+    "tags": [
+      "undersea"
+    ],
+    "url_1080p": "https://sylvan.apple.com/Aerials/2x/Videos/BO_A018_C029_SDR_20190812_SDR_2K_HEVC.mov",
+    "url_1080p_hdr": "https://sylvan.apple.com/Aerials/2x/Videos/BO_A018_C029_HDR_20190812_HDR_2K_HEVC.mov",
+    "url_4k": "https://sylvan.apple.com/Aerials/2x/Videos/BO_A018_C029_SDR_20190812_SDR_4K_HEVC.mov",
+    "url_4k_hdr": "https://sylvan.apple.com/Aerials/2x/Videos/BO_A018_C029_HDR_20190812_HDR_4K_HEVC.mov"
+  },
+  {
+    "location": "Undersea",
+    "title": "Bumpheads",
+    "tags": [
+      "undersea"
+    ],
+    "url_1080p": "https://sylvan.apple.com/Aerials/2x/Videos/BO_A014_C008_SDR_20190719_SDR_2K_HEVC.mov",
+    "url_1080p_hdr": "https://sylvan.apple.com/Aerials/2x/Videos/BO_A014_C008_HDR_20190719_HDR_2K_HEVC.mov",
+    "url_4k": "https://sylvan.apple.com/Aerials/2x/Videos/BO_A014_C008_SDR_20190719_SDR_4K_HEVC.mov",
+    "url_4k_hdr": "https://sylvan.apple.com/Aerials/2x/Videos/BO_A014_C008_HDR_20190719_HDR_4K_HEVC.mov"
+  },
+  {
+    "location": "Undersea",
+    "title": "California Dolphins",
+    "tags": [
+      "undersea"
+    ],
+    "url_1080p": "https://sylvan.apple.com/Aerials/2x/Videos/DL_B002_C011_SDR_20191122_SDR_2K_HEVC.mov",
+    "url_1080p_hdr": "https://sylvan.apple.com/Aerials/2x/Videos/DL_B002_C011_HDR_20191122_HDR_2K_HEVC.mov",
+    "url_4k": "https://sylvan.apple.com/Aerials/2x/Videos/DL_B002_C011_SDR_20191122_SDR_4K_HEVC.mov",
+    "url_4k_hdr": "https://sylvan.apple.com/Aerials/2x/Videos/DL_B002_C011_HDR_20191122_HDR_4K_HEVC.mov"
+  },
+  {
+    "location": "Undersea",
+    "title": "California Kelp Forest",
+    "tags": [
+      "undersea"
+    ],
+    "url_1080p": "https://sylvan.apple.com/Aerials/2x/Videos/g201_CA_A016_C002_SDR_20191114_SDR_2K_HEVC.mov",
+    "url_1080p_hdr": "https://sylvan.apple.com/Aerials/2x/Videos/g201_CA_A016_C002_HDR_20191114_HDR_2K_HEVC.mov",
+    "url_4k": "https://sylvan.apple.com/Aerials/2x/Videos/g201_CA_A016_C002_SDR_20191114_SDR_4K_HEVC.mov",
+    "url_4k_hdr": "https://sylvan.apple.com/Aerials/2x/Videos/g201_CA_A016_C002_HDR_20191114_HDR_4K_HEVC.mov"
+  },
+  {
+    "location": "Undersea",
+    "title": "Costa Rica Dolphins",
+    "tags": [
+      "undersea"
+    ],
+    "url_1080p": "https://sylvan.apple.com/Aerials/2x/Videos/CR_A009_C007_SDR_20191113_SDR_2K_HEVC.mov",
+    "url_1080p_hdr": "https://sylvan.apple.com/Aerials/2x/Videos/CR_A009_C007_HDR_20191113_HDR_2K_HEVC.mov",
+    "url_4k": "https://sylvan.apple.com/Aerials/2x/Videos/CR_A009_C007_SDR_20191113_SDR_4K_HEVC.mov",
+    "url_4k_hdr": "https://sylvan.apple.com/Aerials/2x/Videos/CR_A009_C007_HDR_20191113_HDR_4K_HEVC.mov"
+  },
+  {
+    "location": "Undersea",
+    "title": "Cownose Rays",
+    "tags": [
+      "undersea"
+    ],
+    "url_1080p": "https://sylvan.apple.com/Aerials/2x/Videos/MEX_A006_C008_SDR_20190923_SDR_2K_HEVC.mov",
+    "url_1080p_hdr": "https://sylvan.apple.com/Aerials/2x/Videos/MEX_A006_C008_HDR_20190923_HDR_2K_HEVC.mov",
+    "url_4k": "https://sylvan.apple.com/Aerials/2x/Videos/MEX_A006_C008_SDR_20190923_SDR_4K_HEVC.mov",
+    "url_4k_hdr": "https://sylvan.apple.com/Aerials/2x/Videos/MEX_A006_C008_HDR_20190923_HDR_4K_HEVC.mov"
+  },
+  {
+    "location": "Undersea",
+    "title": "Gray Reef Sharks",
+    "tags": [
+      "undersea"
+    ],
+    "url_1080p": "https://sylvan.apple.com/Aerials/2x/Videos/FK_U009_C004_SDR_20191220_SDR_2K_HEVC.mov",
+    "url_1080p_hdr": "https://sylvan.apple.com/Aerials/2x/Videos/FK_U009_C004_HDR_20191220_HDR_2K_HEVC.mov",
+    "url_4k": "https://sylvan.apple.com/Aerials/2x/Videos/FK_U009_C004_SDR_20191220_SDR_4K_HEVC.mov",
+    "url_4k_hdr": "https://sylvan.apple.com/Aerials/2x/Videos/FK_U009_C004_HDR_20191220_HDR_4K_HEVC.mov"
+  },
+  {
+    "location": "Undersea",
+    "title": "Humpback Whale",
+    "tags": [
+      "undersea"
+    ],
+    "url_1080p": "https://sylvan.apple.com/Aerials/2x/Videos/g201_WH_D004_L014_SDR_20191031_SDR_2K_HEVC.mov",
+    "url_1080p_hdr": "https://sylvan.apple.com/Aerials/2x/Videos/g201_WH_D004_L014_HDR_20191031_HDR_2K_HEVC.mov",
+    "url_4k": "https://sylvan.apple.com/Aerials/2x/Videos/g201_WH_D004_L014_SDR_20191031_SDR_4K_HEVC.mov",
+    "url_4k_hdr": "https://sylvan.apple.com/Aerials/2x/Videos/g201_WH_D004_L014_HDR_20191031_HDR_4K_HEVC.mov"
+  },
+  {
+    "location": "Undersea",
+    "title": "Jacks",
+    "tags": [
+      "undersea"
+    ],
+    "url_1080p": "https://sylvan.apple.com/Aerials/2x/Videos/BO_A014_C023_SDR_20190717_F240F3709_SDR_2K_HEVC.mov",
+    "url_1080p_hdr": "https://sylvan.apple.com/Aerials/2x/Videos/BO_A014_C023_HDR_20190717_F240F3709_HDR_2K_HEVC.mov",
+    "url_4k": "https://sylvan.apple.com/Aerials/2x/Videos/BO_A014_C023_SDR_20190717_F240F3709_SDR_4K_HEVC.mov",
+    "url_4k_hdr": "https://sylvan.apple.com/Aerials/2x/Videos/BO_A014_C023_HDR_20190717_F240F3709_HDR_4K_HEVC.mov"
+  },
+  {
+    "location": "Undersea",
+    "title": "Kelp",
+    "tags": [
+      "undersea"
+    ],
+    "url_1080p": "https://sylvan.apple.com/Aerials/2x/Videos/KP_A010_C002_SDR_20190717_SDR_2K_HEVC.mov",
+    "url_1080p_hdr": "https://sylvan.apple.com/Aerials/2x/Videos/KP_A010_C002_HDR_20190717_HDR_2K_HEVC.mov",
+    "url_4k": "https://sylvan.apple.com/Aerials/2x/Videos/KP_A010_C002_SDR_20190717_SDR_4K_HEVC.mov",
+    "url_4k_hdr": "https://sylvan.apple.com/Aerials/2x/Videos/KP_A010_C002_HDR_20190717_HDR_4K_HEVC.mov"
+  },
+  {
+    "location": "Undersea",
+    "title": "Palau Coral",
+    "tags": [
+      "undersea"
+    ],
+    "url_1080p": "https://sylvan.apple.com/Aerials/2x/Videos/PA_A004_C003_SDR_20190719_SDR_2K_HEVC.mov",
+    "url_1080p_hdr": "https://sylvan.apple.com/Aerials/2x/Videos/PA_A004_C003_HDR_20190719_HDR_2K_HEVC.mov",
+    "url_4k": "https://sylvan.apple.com/Aerials/2x/Videos/PA_A004_C003_SDR_20190719_SDR_4K_HEVC.mov",
+    "url_4k_hdr": "https://sylvan.apple.com/Aerials/2x/Videos/PA_A004_C003_HDR_20190719_HDR_4K_HEVC.mov"
+  },
+  {
+    "location": "Undersea",
+    "title": "Palau Jellies 1",
+    "tags": [
+      "undersea",
+      "dark"
+    ],
+    "url_1080p": "https://sylvan.apple.com/Aerials/2x/Videos/PA_A001_C007_SDR_20190717_SDR_2K_HEVC.mov",
+    "url_1080p_hdr": "https://sylvan.apple.com/Aerials/2x/Videos/PA_A001_C007_HDR_20190719_HDR_2K_HEVC.mov",
+    "url_4k": "https://sylvan.apple.com/Aerials/2x/Videos/PA_A001_C007_SDR_20190717_SDR_4K_HEVC.mov",
+    "url_4k_hdr": "https://sylvan.apple.com/Aerials/2x/Videos/PA_A001_C007_HDR_20190719_HDR_4K_HEVC.mov"
+  },
+  {
+    "location": "Undersea",
+    "title": "Palau Jellies 2",
+    "tags": [
+      "undersea",
+      "dark"
+    ],
+    "url_1080p": "https://sylvan.apple.com/Aerials/2x/Videos/PA_A002_C009_SDR_20190730_ALT01_SDR_2K_HEVC.mov",
+    "url_1080p_hdr": "https://sylvan.apple.com/Aerials/2x/Videos/PA_A002_C009_HDR_20190730_ALT02_HDR_2K_HEVC.mov",
+    "url_4k": "https://sylvan.apple.com/Aerials/2x/Videos/PA_A002_C009_SDR_20190730_ALT01_SDR_4K_HEVC.mov",
+    "url_4k_hdr": "https://sylvan.apple.com/Aerials/2x/Videos/PA_A002_C009_HDR_20190730_ALT02_HDR_4K_HEVC.mov"
+  },
+  {
+    "location": "Undersea",
+    "title": "Palau Jellies 3",
+    "tags": [
+      "undersea",
+      "dark"
+    ],
+    "url_1080p": "https://sylvan.apple.com/Aerials/2x/Videos/PA_A010_C007_SDR_20190717_SDR_2K_HEVC.mov",
+    "url_1080p_hdr": "https://sylvan.apple.com/Aerials/2x/Videos/conform_PA_A010_C007_HDR_2019070_HDR_2K_HEVC.mov",
+    "url_4k": "https://sylvan.apple.com/Aerials/2x/Videos/PA_A010_C007_SDR_20190717_SDR_4K_HEVC.mov",
+    "url_4k_hdr": "https://sylvan.apple.com/Aerials/2x/Videos/conform_PA_A010_C007_HDR_2019070_HDR_4K_HEVC.mov"
+  },
+  {
+    "location": "Undersea",
+    "title": "Red Sea Coral",
+    "tags": [
+      "undersea"
+    ],
+    "url_1080p": "https://sylvan.apple.com/Aerials/2x/Videos/RS_A008_C010_SDR_20191218_SDR_2K_HEVC.mov",
+    "url_1080p_hdr": "https://sylvan.apple.com/Aerials/2x/Videos/RS_A008_C010_HDR_20191218_HDR_2K_HEVC.mov",
+    "url_4k": "https://sylvan.apple.com/Aerials/2x/Videos/RS_A008_C010_SDR_20191218_SDR_4K_HEVC.mov",
+    "url_4k_hdr": "https://sylvan.apple.com/Aerials/2x/Videos/RS_A008_C010_HDR_20191218_HDR_4K_HEVC.mov"
+  },
+  {
+    "location": "Undersea",
+    "title": "Sea Stars",
+    "tags": [
+      "undersea"
+    ],
+    "url_1080p": "https://sylvan.apple.com/Aerials/2x/Videos/BO_A012_C031_SDR_20190726_SDR_2K_HEVC.mov",
+    "url_1080p_hdr": "https://sylvan.apple.com/Aerials/2x/Videos/BO_A012_C031_HDR_20190726_HDR_2K_HEVC.mov",
+    "url_4k": "https://sylvan.apple.com/Aerials/2x/Videos/BO_A012_C031_SDR_20190726_SDR_4K_HEVC.mov",
+    "url_4k_hdr": "https://sylvan.apple.com/Aerials/2x/Videos/BO_A012_C031_HDR_20190726_HDR_4K_HEVC.mov"
+  },
+  {
+    "location": "Undersea",
+    "title": "Seals",
+    "tags": [
+      "undersea"
+    ],
+    "url_1080p": "https://sylvan.apple.com/Aerials/2x/Videos/SE_A016_C009_SDR_20190717_SDR_2K_HEVC.mov",
+    "url_1080p_hdr": "https://sylvan.apple.com/Aerials/2x/Videos/SE_A016_C009_HDR_20190717_HDR_2K_HEVC.mov",
+    "url_4k": "https://sylvan.apple.com/Aerials/2x/Videos/SE_A016_C009_SDR_20190717_SDR_4K_HEVC.mov",
+    "url_4k_hdr": "https://sylvan.apple.com/Aerials/2x/Videos/SE_A016_C009_HDR_20190717_HDR_4K_HEVC.mov"
+  },
+  {
+    "location": "Undersea",
+    "title": "Tahiti Waves 1",
+    "tags": [
+      "undersea"
+    ],
+    "url_1080p": "https://sylvan.apple.com/Aerials/2x/Videos/g201_TH_804_A001_8_SDR_20191031_SDR_2K_HEVC.mov",
+    "url_1080p_hdr": "https://sylvan.apple.com/Aerials/2x/Videos/g201_TH_804_A001_8_HDR_20191031_HDR_2K_HEVC.mov",
+    "url_4k": "https://sylvan.apple.com/Aerials/2x/Videos/g201_TH_804_A001_8_SDR_20191031_SDR_4K_HEVC.mov",
+    "url_4k_hdr": "https://sylvan.apple.com/Aerials/2x/Videos/g201_TH_804_A001_8_HDR_20191031_HDR_4K_HEVC.mov"
+  },
+  {
+    "location": "Undersea",
+    "title": "Tahiti Waves 2",
+    "tags": [
+      "undersea"
+    ],
+    "url_1080p": "https://sylvan.apple.com/Aerials/2x/Videos/g201_TH_803_A001_8_SDR_20191031_SDR_2K_HEVC.mov",
+    "url_1080p_hdr": "https://sylvan.apple.com/Aerials/2x/Videos/g201_TH_803_A001_8_HDR_20191031_HDR_2K_HEVC.mov",
+    "url_4k": "https://sylvan.apple.com/Aerials/2x/Videos/g201_TH_803_A001_8_SDR_20191031_SDR_4K_HEVC.mov",
+    "url_4k_hdr": "https://sylvan.apple.com/Aerials/2x/Videos/g201_TH_803_A001_8_HDR_20191031_HDR_4K_HEVC.mov"
+  }
+]
